@@ -4,20 +4,21 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>favoritos</title>
+        <link rel="stylesheet" href="css/estilos.css">
     </head>
     <body>
 
-        <header>
+        <header class="menu">
 
             <h1>Concesionario Garcia</h1>
 
-            <nav class="menu">
+            <nav class="menu__link">
 
-                <ul>
-                    <li><a href="./index.html">Inicio</a></li>
-                    <li><a href="./vehiculos.html">Vehiculos</a></li>
-                    <li><a href="./favorito.html">Favoritos</a></li>
-                    <li><a href="./contacto.html">Contacto</a></li>
+                <ul class="menu__link--estilo">
+                    <li><a href="./index.html" class="menu__link--decoracion">Inicio</a></li>
+                    <li><a href="./vehiculos.html" class="menu__link--decoracion">Vehiculos</a></li>
+                    <li><a href="./favorito.html" class="menu__link--decoracion">Favoritos</a></li>
+                    <li><a href="./contacto.html" class="menu__link--decoracion">Contacto</a></li>
                 </ul>
 
             </nav>
@@ -26,23 +27,21 @@
 
             <main>
 
-                <section class="favoritos">
+                <section>
 
-                    <h2>Favoritos</h2>
+                    <h2 class="titulo__buscador--resultados">Favoritos</h2>
 
-                    <p>Aquí puedes ver los vehículos que has agregado a tus favoritos.</p>
+                    <p class="filtro__texto">Aquí puedes ver los vehículos que has agregado a tus favoritos.</p>
 
                 </section>
 
-                <section class="vehiculos-favoritos">
+                <section>
 
-                    <h3>Vehículos Favoritos</h3>
-
-                    <p>
+                    <p class="filtro__texto">
                         Todavia no has agregado ningún vehículo a tus favoritos. Explora nuestro catálogo y añade los vehículos que te interesen.
                     </p>
 
-                    <a href="vehiculos.html">Explorar Vehiculos</a>
+                    <a href="vehiculos.html" class="favoritos__link">Explorar Vehiculos</a>
 
                 </section>
 
