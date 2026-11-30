@@ -4,20 +4,21 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Vehiculos</title>
+        <link rel="stylesheet" href="css/estilos.css">
     </head>
     <body>
         
-        <header>
+        <header class="menu">
 
             <h1>Concesionario Garcia</h1>
 
-            <nav class="menu">
+            <nav class="menu__link">
 
-                <ul>
-                    <li><a href="./index.html">Inicio</a></li>
-                    <li><a href="./vehiculos.html">Vehiculos</a></li>
-                    <li><a href="./favorito.html">Favoritos</a></li>
-                    <li><a href="./contacto.html">Contacto</a></li>
+                <ul class="menu__link--estilo">
+                    <li><a href="./index.html" class="menu__link--decoracion">Inicio</a></li>
+                    <li><a href="./vehiculos.html" class="menu__link--decoracion">Vehiculos</a></li>
+                    <li><a href="./favorito.html" class="menu__link--decoracion">Favoritos</a></li>
+                    <li><a href="./contacto.html" class="menu__link--decoracion">Contacto</a></li>
                 </ul>
 
             </nav>
@@ -28,53 +29,59 @@
 
             <section class="catalogo">
 
-                <h2>Vehículos Disponibles</h2>
+                <h2 class="titulo__vehiculo">Vehículos Disponibles</h2>
 
-                <p>Explora nuestra amplia gama de vehículos y encuentra el coche que se adapte a tu estilo y necesidades.</p>
+                <p class="titulo__descripcion">Explora nuestra amplia gama de vehículos y encuentra el coche que se adapte a tu estilo y necesidades.</p>
 
             </section>
 
             <section class="filtro">
                 
-                <h3>Filtrar por Marca</h3>
+                <h3 class="titulo__buscador">Filtrar por Marca</h3>
 
-                <form action="marca">Marca:
-                    <select name="marca" id="marca">
-                        <option value="Toyota">Toyota</option>
-                        <option value="Honda">Honda</option>
-                        <option value="Ford">Ford</option>
-                        <option value="Chevrolet">Chevrolet</option>
-                        <option value="Nissan">Nissan</option>
-                        <option value="BMW">BMW</option>
-                        <option value="Audi">Audi</option>
-                        <option value="Volkswagen">Volkswagen</option>
-                        <option value="Mercedes-Benz">Mercedes-Benz</option>
-                        <option value="Hyundai">Hyundai</option>
-                        <option value="Seat">Seat</option>
-                        <option value="Renault">Renault</option>
-                        <option value="Opel">Opel</option>
-                    </select>
+                <form action="marca">
+                    <label for="marca">
+                        Marca:
+                        <select name="marca" id="marca" class="filtro__marca">
+                            <option value="Toyota">Toyota</option>
+                            <option value="Honda">Honda</option>
+                            <option value="Ford">Ford</option>
+                            <option value="Chevrolet">Chevrolet</option>
+                            <option value="Nissan">Nissan</option>
+                            <option value="BMW">BMW</option>
+                            <option value="Audi">Audi</option>
+                            <option value="Volkswagen">Volkswagen</option>
+                            <option value="Mercedes-Benz">Mercedes-Benz</option>
+                            <option value="Hyundai">Hyundai</option>
+                            <option value="Seat">Seat</option>
+                            <option value="Renault">Renault</option>
+                            <option value="Opel">Opel</option>
+                        </select>
+                    </label>
+                
 
-                    <label for="Modelo">Modelo:</label>
-                    <input type="text" name="modelo" id="modelo">
-
-
-                    <label for="combustible">Combustible:</label>
-
-                    <select name="combustible" id="combustible">
-                        <option value="Gasolina">Gasolina</option>
-                        <option value="Diésel">Diésel</option>
-                        <option value="Eléctrico">Eléctrico</option>
-                        <option value="Híbrido">Híbrido</option>
-                    </select>
+                    <label for="Modelo" class="filtro__modelo">Modelo:
+                        <input type="text" name="modelo" id="modelo">
+                    </label>
 
 
-                    <label for="cambio">Transmision:</label>
+                    <label>
+                    Combustible:
+                        <select name="combustible" id="combustible" class= "filtro__combustible">
+                            <option value="Gasolina">Gasolina</option>
+                            <option value="Diésel">Diésel</option>
+                            <option value="Eléctrico">Eléctrico</option>
+                            <option value="Híbrido">Híbrido</option>
+                        </select>
+                    </label>
 
-                    <select name="cambio" id="cambio">
-                        <option value="Manual">Manual</option>
-                        <option value="Automática">Automática</option>
-                    </select>
+                    <label>
+                        Transmision:
+                        <select name="cambio" id="cambio" class="filtro__transmision">
+                            <option value="Manual">Manual</option>
+                            <option value="Automática">Automática</option>
+                        </select>
+                    </label>
 
                     <label for="anio">Año:</label>
                     <input type="number" name="anio" id="anio">
@@ -102,13 +109,13 @@
 
         </main>
 
-         <footer>
+         <footer class="footer">
 
             <p>© 2024 Concesionario Garcia. Todos los derechos reservados.</p>
 
             <nav>
-                <a href="contacto.html">Contacto</a>
-                <a href ="marcas.html">Marcas con las que trabajamos</a>
+                <a href="contacto.html" class="footer__enlace">Contacto |</a>
+                <a href ="marcas.html" class="footer__enlace">Marcas con las que trabajamos</a>
 
             </nav>
 
