@@ -419,3 +419,22 @@
     margin-top: 1rem;
     margin-bottom: 2rem;
 }
+
+.contacto__formulario{
+    display: flex;
+    flex-direction: column;
+    background-color: #f3f2f2;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 80%;
+    gap: 1.5rem
+}
+
+.contacto__boton {
+    background-color: #c9c3c3;
+    border: none;
+    border-radius: 8px;
+    padding: 0.8rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
