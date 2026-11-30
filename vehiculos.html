@@ -40,7 +40,7 @@
                 <h3 class="titulo__buscador">Filtrar por Marca</h3>
 
                 <form action="marca" class="filtro__formulario">
-                    <label for="marca">
+                    <label for="marca" class="filtro__campo">
                         Marca:
                         <select name="marca" id="marca">
                             <option value="Toyota">Toyota</option>
@@ -60,12 +60,12 @@
                     </label>
                 
 
-                    <label for="Modelo">Modelo:
+                    <label for="Modelo" class="filtro__campo">Modelo:
                         <input type="text" name="modelo" id="modelo">
                     </label>
 
 
-                    <label>
+                    <label class="filtro__campo">
                     Combustible:
                         <select name="combustible" id="combustible">
                             <option value="Gasolina">Gasolina</option>
@@ -75,7 +75,7 @@
                         </select>
                     </label>
 
-                    <label>
+                    <label class="filtro__campo">
                         Transmision:
                         <select name="cambio" id="cambio">
                             <option value="Manual">Manual</option>
@@ -83,14 +83,14 @@
                         </select>
                     </label>
 
-                    <label for="anio">Año:</label>
+                    <label for="anio" class="filtro__campo" >Año:</label>
                     <input type="number" name="anio" id="anio">
 
-                    <label for="precioMin">Precio Minimo (€):</label>
+                    <label for="precioMin" class="filtro__campo">Precio Minimo (€):</label>
                     <input type="number" name="precio" id="precio">
 
 
-                    <label for="precioMax">Precio Maximo (€):</label>
+                    <label for="precioMax" class="filtro__campo">Precio Maximo (€):</label>
                     <input type="number" name="precioMax" id="precioMax">
 
                     <button type="submit">Usar Filtro</button>
@@ -100,7 +100,6 @@
             </section>
 
             <section class="resultados">
-
                 <h3>Resultados de la búsqueda</h3>
 
                 <p>Aquí se mostrarán los vehículos que coincidan con tus criterios de búsqueda.</p>
