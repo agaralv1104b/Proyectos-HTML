@@ -347,3 +347,14 @@
     flex-direction: column;
     gap: 0,5rem;
 }
+
+.filtro__selector{
+    width: 80%;
+    height: 40px;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #cccc;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 15px;
+}
