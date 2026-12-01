@@ -510,5 +510,10 @@
 .novedades__lista-estilo{
     text-decoration: none;
     color: black;
+}
+
+.novedades__titulo{
+    text-align: center;
+    padding: 0.7rem;
 
 }
