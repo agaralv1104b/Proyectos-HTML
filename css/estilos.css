@@ -495,3 +495,14 @@
     align-self: center;
 
 }
+
+
+/*Pagina Novedades*/
+
+.novedades__listas{
+    display: flex;
+    flex-direction: row;
+    list-style: disc;
+    gap: 4rem;
+    justify-self: center;
+}
