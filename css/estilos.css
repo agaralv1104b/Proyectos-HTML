@@ -529,3 +529,16 @@
     margin-top: 1rem;
     margin-bottom: 2rem;
 }
+
+
+@media (width < 500px){
+    .titulo__menu{
+        font-size: 0.7rem;
+    }
+
+    .inicio__titulo{
+        font-size: 1.5rem;
+    }
+}
+
+@media (width > 700px){}
