@@ -506,3 +506,9 @@
     gap: 4rem;
     justify-self: center;
 }
+
+.novedades__lista-estilo{
+    text-decoration: none;
+    color: black;
+
+}
