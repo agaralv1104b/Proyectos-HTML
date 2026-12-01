@@ -1,5 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
+
+/* :root{
+    --color-principal: #c9c3c3;
+    --bg-principal: #f3f2f2;
+
+    --color-secundario: #000000;
+    --bg-secundario: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root{
+        --color-principal: #c9c3c3;
+        --bg-principal: #f3f2f2;
+
+        --color-secundario: #000000;
+        --bg-secundario: #ffffff;
+    }
+} */
+
 *{
     font-family:'Economica', sans-serif;
 }
