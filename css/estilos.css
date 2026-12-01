@@ -517,3 +517,9 @@
     padding: 0.7rem;
 
 }
+
+.novedades__descripcion{
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
