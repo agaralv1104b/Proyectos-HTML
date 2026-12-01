@@ -211,10 +211,12 @@
 
 .destacado__imagen{
     grid-area: imagen;
-    width: 80%;
+    width: 250px;
     height: 310px;
+    object-fit: cover;
     border-radius: 15px;
     justify-self: center;
+    flex-shrink: 0;
 }
 
 
