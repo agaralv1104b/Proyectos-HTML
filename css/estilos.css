@@ -462,17 +462,25 @@
 
 /* Pagina Ofertas */
 
-.ofertas__titulo{
+.ofertas__titulo-estilo{
+    display: flex;
+    justify-content: center;
+    margin-left: 12rem;
     text-align: center;
-    font-size: 1rem
+    font-size: 1rem;
+    background-color: #777373;
+    padding: 0.7rem;
+    width: 12rem;
+    border-radius: 10px;  
 }
 
 
 .ofertas__lista{
     display: flex;
-    flex-direction: column;
-    list-style: none;
-    gap: 1rem;
+    flex-direction: row;
+    list-style: disc;
+    gap: 4rem;
+    justify-self: center;
 }
 
 
