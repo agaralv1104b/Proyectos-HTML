@@ -481,3 +481,9 @@
     color: black;
 
 }
+
+.ofertas__texto {
+    text-align: center;
+    align-self: center;
+
+}
