@@ -17,12 +17,15 @@
         --bg-principal: #1e1e1e;
 
         --color-secundario: #000000;
-        --bg-secundario: #333333;
+        --bg-secundario: rgb(11 29 81 / 0.63);
     }
-} */
-
+}
 *{
     font-family:'Economica', sans-serif;
+}
+
+.cuerpo{
+    background-color: var(--bg-secundario);
 }
 
 .titulo__menu{
@@ -102,7 +105,7 @@
 
 .buscador{
     display: flex;
-    background-color: #f3f2f2;
+    background-color: var(--bg-secundario);
     border-radius: 10px;
     flex-direction: column;
     align-items: center;
@@ -177,7 +180,7 @@
 
 .destacados{
     display: grid;
-    background-color: #f3f2f2;
+    background-color: var(--bg-secundario);
     border-radius: 10px;
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "titulo imagen" "descripcion imagen";
@@ -224,7 +227,7 @@
 
 .ofertas{
     display: grid;
-    background-color: #f3f2f2;
+    background-color: var(--bg-secundario);
     border-radius: 10px;
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "enlace titulo" "enlace descripcion";
@@ -278,7 +281,7 @@
 .novedades{
     display: block;
     margin-top: 9rem;
-    background-color: #f3f2f2;
+    background-color: var(--bg-secundario);
     border-radius: 10px;
 }
 
@@ -454,7 +457,7 @@
 .contacto__formulario{
     display: flex;
     flex-direction: column;
-    background-color: #f3f2f2;
+    background-color: var(--bg-secundario);
     padding: 2rem;
     border-radius: 10px;
     width: 80%;
