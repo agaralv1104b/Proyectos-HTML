@@ -1,21 +1,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
+:root{
+    /*Modo claro*/
+    --color-principal: #000000;
+    --bg-principal: #ffffff;
 
-/* :root{
-    --color-principal: #c9c3c3;
-    --bg-principal: #f3f2f2;
-
-    --color-secundario: #000000;
-    --bg-secundario: #ffffff;
+    --color-secundario: #ffffff;
+    --bg-secundario: #c9c3c3;
 }
+
+    /*Modo oscuro*/
 
 @media (prefers-color-scheme: dark) {
     :root{
-        --color-principal: #c9c3c3;
-        --bg-principal: #f3f2f2;
+        --color-principal: #ffffff;
+        --bg-principal: #1e1e1e;
 
         --color-secundario: #000000;
-        --bg-secundario: #ffffff;
+        --bg-secundario: #333333;
     }
 } */
 
@@ -37,7 +39,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
-    background-color: #c9c3c3
+    background-image: src("./");
         
 }
 
