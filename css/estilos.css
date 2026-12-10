@@ -535,6 +535,15 @@
     margin-bottom: 2rem;
 }
 
+.titulo__carrito{
+    display: block;
+    text-align: center;
+    background-color: #c9c3c3;
+    border-radius: 10px;
+    padding: 1rem;
+    justify-self: center;
+}
+
 
 @media (width < 500px){
     .titulo__menu{
