@@ -544,6 +544,13 @@
     justify-self: center;
 }
 
+.descripcion__carrito{
+    text-align: center;
+    margin-bottom: 15rem
+    240px
+;
+}
+
 
 @media (width < 500px){
     .titulo__menu{
