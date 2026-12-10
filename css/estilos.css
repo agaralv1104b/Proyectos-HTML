@@ -535,6 +535,12 @@
     margin-bottom: 2rem;
 }
 
+
+.carrito{
+    text-align: center;
+    margin: 8rem;
+}
+
 .titulo__carrito{
     display: block;
     text-align: center;
