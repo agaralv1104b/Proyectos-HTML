@@ -586,5 +586,11 @@
         margin: 1rem
     }
 
+    .inicio__link{
+        display: inline-block;
+        margin: 1rem 0;
+        
+    }
+
 
 @media (width > 700px){}
