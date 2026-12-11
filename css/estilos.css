@@ -648,4 +648,16 @@
         font-size: 2rem;
     }
 
+    .destacado__descripcion{
+        width: 90%;
+        margin: 0;
+        text-align: center;
+
+    }
+
+    .destacado__imagen{
+        max-width: 90%;
+        height: auto;
+    }
+
 @media (width > 700px){}
