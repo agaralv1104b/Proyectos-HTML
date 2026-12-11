@@ -592,5 +592,22 @@
 
     }
 
+    .buscador {
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        padding: 0 0.5rem 1rem;
+        box-sizing: border-box;
+    }
+
+    .buscador__subtitulo {
+        font-size: 1.5rem;
+        margin: 1rem 0;
+    }
+
+    .buscador__contenido {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+}
+
 
 @media (width > 700px){}
