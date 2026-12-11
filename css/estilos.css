@@ -628,5 +628,24 @@
         grid-column: 1 / -1;
     }
 
-    
+    /*Destacado*/
+
+    .destacados{
+        grid-template-columns: 1fr;
+        grid-template-areas:
+                "titulo"
+                "descripcion"
+                "imagen"
+        ;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+    }
+
+    .destacado__titulo{
+        width: auto;
+        margin: 1rem;
+        padding: 1rem;
+        font-size: 2rem;
+    }
+
 @media (width > 700px){}
