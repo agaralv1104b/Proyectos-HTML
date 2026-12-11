@@ -660,4 +660,25 @@
         height: auto;
     }
 
+    /*Ofertas*/
+
+    .ofertas{
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "titulo"
+        "descripcion"
+        "enlace";
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+    }
+
+    .ofertas_titulo{
+        margin: 1rem;
+    }
+
+    .ofertas_descripcion{
+        
+    }
+
 @media (width > 700px){}
