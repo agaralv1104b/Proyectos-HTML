@@ -558,37 +558,36 @@
 }
 
 
-@media (max-width: 600px ){
-    .menu__links{
+@media (max-width: 600px ) {
+    .menu__links {
         margin: 0.5rem;
     }
 
-    .menu__link--estilo{
+    .menu__link--estilo {
         flex-wrap: wrap;
         justify-content: center;
         gap: 0.5rem 1rem;
         padding: 0;
         margin: 0.3rem;
     }
-}
 
-    .menu__link--decoracion{
+
+    .menu__link--decoracion {
         margin: 0.3rem;
     }
 
 
     /*Inicio*/
-
-    .inicio{
+    .inicio {
         margin-top: 1.5rem;
     }
 
-    .inicio__titulo{
+    .inicio__titulo {
         font-size: 2rem;
         margin: 1rem
     }
 
-    .inicio__link{
+    .inicio__link {
         display: inline-block;
         margin: 1rem 0;
 
@@ -596,7 +595,6 @@
 
 
     /*Buscador*/
-
     .buscador {
         margin-top: 2rem;
         margin-bottom: 2rem;
@@ -612,83 +610,80 @@
     .buscador__contenido {
         grid-template-columns: 1fr 1fr;
         grid-template-rows: auto;
-}
+    }
 
     .buscador__vehiculo,
-    .buscador__combustible{
+    .buscador__combustible {
         width: 50%;
         flex-wrap: wrap;
         gap: 0.5rem;
         justify-self: center;
     }
 
-    .buscador--boton{
+    .buscador--boton {
         width: 100%;
         grid-column: 1 / -1;
     }
 
     /*Destacado*/
-
-    .destacados{
+    .destacados {
         grid-template-columns: 1fr;
         grid-template-areas:
                 "titulo"
                 "descripcion"
-                "imagen"
-        ;
+                "imagen";
         margin-bottom: 2rem;
         padding-bottom: 1rem;
     }
 
-    .destacado__titulo{
+    .destacado__titulo {
         width: auto;
         margin: 1rem;
         padding: 1rem;
         font-size: 2rem;
     }
 
-    .destacado__descripcion{
+    .destacado__descripcion {
         width: 90%;
         margin: 0;
         text-align: center;
 
     }
 
-    .destacado__imagen{
+    .destacado__imagen {
         max-width: 90%;
         height: auto;
     }
 
     /*Ofertas*/
-
-    .ofertas{
+    .ofertas {
         grid-template-columns: 1fr;
         margin-top: 2rem;
         margin-bottom: 2rem;
         padding-bottom: 1rem;
     }
 
-    .ofertas_titulo{
+    .ofertas_titulo {
         margin: 1rem;
     }
 
-    .ofertas_descripcion{
+    .ofertas_descripcion {
         width: 100%;
         margin: 1rem;
         text-align: center;
     }
 
-    .ofertas__enlace{
+    .ofertas__enlace {
         font-size: 1.5rem;
     }
 
-    .ofertas__titulo-estilo{
+    .ofertas__titulo-estilo {
         margin: 1rem;
         width: fit-content;
     }
 
     .ofertas__lista,
-    .novedades__lista{
+    .novedades__lista {
         flex-direction: column;
         gap: 1rem;
         padding-left: 2rem;
@@ -697,48 +692,55 @@
     }
 
     /*Novedades*/
-
-    .novedades{
+    .novedades {
         margin-top: 2rem;
     }
 
-    .novedades__descripcion{
+    .novedades__descripcion {
         margin: 1rem;
     }
 
-    .novedades__enlace{
+    .novedades__enlace {
         margin: 1rem;
     }
 
     /*Footer*/
-
-    .footer{
+    .footer {
         margin-top: 3rem;
         text-align: center;
     }
 
 
     /*Vehiculos*/
-
-    .titulo__buscador{
+    .titulo__buscador {
         margin: 1rem;
     }
 
-    .filtro{
+    .filtro {
         padding: 1rem;
     }
 
-    .filtro__selector{
+    .filtro__selector {
         width: 100%;
     }
 
-    .filtro__boton{
+    .filtro__boton {
         grid-column: 1 / -1;
         justify-self: stretch;
         width: 100%;
         margin-right: 0;
         font-size: 1rem;
-        padding: 1rem ;
+        padding: 1rem;
     }
 
+    /*carrito*/
+    .carrito {
+        margin: 2rem;
+    }
+
+    .descripcion__carrito {
+        margin-botton: 2rem;
+    }
+
+}
 @media (width > 700px){}
