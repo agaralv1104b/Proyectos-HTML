@@ -572,4 +572,11 @@
     }
 }
 
+    .menu__link--decoracion{
+        margin: 0.3rem;
+    }
+
+
+    
+
 @media (width > 700px){}
