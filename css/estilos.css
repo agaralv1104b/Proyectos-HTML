@@ -558,13 +558,17 @@
 }
 
 
-@media (width < 500px){
-    .titulo__menu{
-        font-size: 0.7rem;
+@media (max-width: 768px){
+    .menu__links{
+        margin: 0.5rem;
     }
 
-    .inicio__titulo{
-        font-size: 1.5rem;
+    .menu__link--estilo{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 1rem;
+        padding: 0;
+        margin: 0.3rem;
     }
 }
 
