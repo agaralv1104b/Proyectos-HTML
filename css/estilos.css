@@ -710,9 +710,35 @@
         margin: 1rem;
     }
 
+    /*Footer*/
+
     .footer{
         margin-top: 3rem;
         text-align: center;
+    }
+
+
+    /*Vehiculos*/
+
+    .titulo__buscador{
+        margin: 1rem;
+    }
+
+    .filtro{
+        padding: 1rem;
+    }
+
+    .filtro__selector{
+        width: 100%;
+    }
+
+    .filtro__boton{
+        grid-column: 1 / -1;
+        justify-self: stretch;
+        width: 100%;
+        margin-right: 0;
+        font-size: 1rem;
+        padding: 1rem ;
     }
 
 @media (width > 700px){}
