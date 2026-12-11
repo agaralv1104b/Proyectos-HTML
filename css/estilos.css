@@ -577,6 +577,8 @@
     }
 
 
+    /*Inicio*/
+
     .inicio{
         margin-top: 1.5rem;
     }
@@ -591,6 +593,9 @@
         margin: 1rem 0;
 
     }
+
+
+    /*Buscador*/
 
     .buscador {
         margin-top: 2rem;
@@ -609,5 +614,19 @@
         grid-template-rows: auto;
 }
 
+    .buscador__vehiculo,
+    .buscador__combustible{
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        flex-wrap: wrap;
+        gap:0.5rem;
+    }
 
+    .buscador--boton{
+        width: 100%;
+        grid-column: 1 / -1;
+    }
+
+    
 @media (width > 700px){}
