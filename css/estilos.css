@@ -663,10 +663,6 @@
 
     .ofertas{
         grid-template-columns: 1fr;
-        grid-template-areas:
-        "titulo"
-        "descripcion"
-        "enlace";
         margin-top: 2rem;
         margin-bottom: 2rem;
         padding-bottom: 1rem;
@@ -712,6 +708,11 @@
 
     .novedades__enlace{
         margin: 1rem;
+    }
+
+    .footer{
+        margin-top: 3rem;
+        text-align: center;
     }
 
 @media (width > 700px){}
