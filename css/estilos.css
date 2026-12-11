@@ -577,6 +577,14 @@
     }
 
 
-    
+    .inicio{
+        margin-top: 1.5rem;
+    }
+
+    .inicio__titulo{
+        font-size: 2rem;
+        margin: 1rem
+    }
+
 
 @media (width > 700px){}
